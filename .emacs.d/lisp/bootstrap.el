@@ -35,6 +35,10 @@
 		    indent-tabs-mode nil))))
 (use-package corfu)
 
+(use-package adaptive-wrap
+  :ensure t
+  :hook (org-mode . adaptive-wrap-prefix-mode))
+
 (require 'project)
 
 (provide 'bootstrap)

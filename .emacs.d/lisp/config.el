@@ -58,7 +58,7 @@
   :init
   (global-corfu-mode))
 
-
+(add-hook 'org-mode-hook #'org-num-mode)
 
 (require 'navigation)
 (require 'ai)

@@ -60,6 +60,8 @@
 
 (add-hook 'org-mode-hook #'org-num-mode)
 
+(setq confirm-kill-emacs #'yes-or-no-p)
+
 (require 'navigation)
 (require 'ai)
 (require 'project-ai)
